@@ -1,0 +1,6 @@
+/target
+
+# Personal puzzle inputs — don't commit or share these
+input.txt
+
+.idea/
